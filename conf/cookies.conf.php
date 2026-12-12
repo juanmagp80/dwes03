@@ -1,0 +1,5 @@
+
+<?php
+
+define('COOKIE_SALT_JGP', '_JGP_DWES03_2026!');
+define('MAX_ULTIMAS_FECHAS_BUSCADAS', 5);
